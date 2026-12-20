@@ -3,7 +3,7 @@ name = "ageauth"
 version = "0.1.0"
 description = "Ingest local CLI auth into age-encrypted NixOS/Colmena secrets"
 readme = "README.md"
-license = "GPL-3.0-or-later"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
@@ -13,7 +13,6 @@ dependencies = [
   "typer>=0.12",
 ]
 classifiers = [
-  "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
   "Programming Language :: Python :: 3.12",
 ]
 
