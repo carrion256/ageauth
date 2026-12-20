@@ -41,8 +41,9 @@ ageauth verify --host worker --identity ~/.config/age/keys.txt --manifest ~/infr
 
 ## License
 
-`ageauth` is free software licensed under
-[GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html).
+`ageauth` is licensed under the
+[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/LICENSE).
+See [LICENSE](LICENSE).
 
 See [SECURITY.md](SECURITY.md) for private vulnerability reporting and
 credential-exposure guidance.
